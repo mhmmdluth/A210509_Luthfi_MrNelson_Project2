@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75345345164",
+    "project_id": "hypulse-5baed",
+    "storage_bucket": "hypulse-5baed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75345345164:android:0a5d6f33d14c3c885259a9",
+        "android_client_info": {
+          "package_name": "com.example.a210509_mrnelson_lab4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzQXEz4Hd56RAQ3zWbVurM6pk3FW2FCWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

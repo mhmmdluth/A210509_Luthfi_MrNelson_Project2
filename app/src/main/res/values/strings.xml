@@ -1,3 +1,51 @@
 <resources>
-    <string name="app_name">A210509_MrNelson_Project_1</string>
+    <string name="app_name">HyPulse</string>
+    <string name="community_map_view">MAP VIEW</string>
+    <string name="community_list_view">LIST VIEW</string>
+    <string name="community_no_posts">No access points indexed yet.</string>
+    <string name="community_route_button">ROUTE TO STATION</string>
+    <string name="community_share_title">Share Water Fountain</string>
+    <string name="community_location_label">Fountain Location Name</string>
+    <string name="community_gps_button">LOCATE ME VIA GPS</string>
+    <string name="community_address_resolve">RESOLVE ADDRESS LOCATION</string>
+    <string name="community_select_photo">SELECT PHOTO</string>
+    <string name="community_photo_attached">PHOTO ATTACHED</string>
+    <string name="community_share_confirm">SHARE</string>
+    <string name="community_cancel">CANCEL</string>
+    <string name="community_snippet_verified">Verified Water Station by %1$s</string>
+    <string name="community_upload_desc">Upload Access Point</string>
+    <string name="community_fountain_asset_desc">Fountain Asset</string>
+    <string name="community_gps_locked">GPS Signal Locked!</string>
+    <string name="community_gps_synced">GPS Signal Synchronized!</string>
+    <string name="community_coordinates_locked">Coordinates Locked: %1$s, %2$s</string>
+    <string name="community_address_label">Enter Street/Building Address</string>
+    <string name="community_address_resolved">Address Resolved!</string>
+    <string name="community_location_not_found">Location not found. Try adding city or country name.</string>
+    <string name="community_acquire_location_error">Please acquire GPS or resolve an address first.</string>
+    <string name="community_gps_mode">GPS</string>
+    <string name="community_address_mode">ADDRESS</string>
+    <string name="community_error_prefix">Error: %1$s</string>
+
+    <!-- Dashboard Strings -->
+    <string name="dashboard_greeting">Hello, %1$s!</string>
+    <string name="dashboard_progress_percentage">%1$d%%</string>
+    <string name="dashboard_intake_target">%1$d/%2$d ml</string>
+    <string name="dashboard_custom_intake">Custom Water Intake</string>
+    <string name="dashboard_volume_placeholder">Volume (ml)</string>
+    <string name="dashboard_add_button">ADD</string>
+    <string name="dashboard_invalid_amount_error">Please enter a valid amount (Max 5000ml)</string>
+    <string name="dashboard_health_tips">Health Tips</string>
+    <string name="dashboard_quick_add">+%1$dml</string>
+
+    <!-- Profile Strings -->
+    <string name="profile_daily_goal_label">Daily Goal</string>
+    <string name="profile_unit_ml">%1$d ml</string>
+    <string name="profile_logout">LOGOUT</string>
+    <string name="profile_set_goal_title">Set Daily Goal</string>
+    <string name="profile_daily_goal_hint">Daily Goal (ml)</string>
+    <string name="profile_save">SAVE</string>
+    <string name="profile_cancel">CANCEL</string>
+    <string name="profile_edit_name_title">Edit Name</string>
+    <string name="profile_enter_name_hint">Enter Name</string>
+    <string name="profile_select_color_title">Select Avatar Color</string>
 </resources>
